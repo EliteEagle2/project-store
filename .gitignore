@@ -1,4 +1,8 @@
 # .gitignore: files Git should never add to this repo
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
 
 # Keys, passwords and other secrets
 .env
